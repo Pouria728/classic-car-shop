@@ -1,5 +1,7 @@
 # فروشگاه خودروهای کلاسیک | Classic Car Shop
 
+> **University course project (January 2026)** - my first web project, kept here as-is to show where I started. For my current work, see [market-move-intelligence](https://github.com/Pouria728/market-move-intelligence) and [Adel-Lens_PortalDemo](https://github.com/Pouria728/Adel-Lens_PortalDemo).
+
 A small static e-commerce demo for a classic-car dealership — product listing, product detail pages, a shopping cart with quantity controls and a live total, and a form to add new listings. Built with plain HTML, CSS, and JavaScript — no framework, no build step, no backend.
 
 ## Features
